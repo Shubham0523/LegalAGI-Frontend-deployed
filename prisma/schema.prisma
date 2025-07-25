@@ -1,0 +1,61 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model ChatSession {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id")
+  title     String?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // One-to-many relationship with messages
+  messages Message[]
+
+  @@index([userId])
+  @@map("chat_sessions")
+}
+
+model Message {
+  id        String      @id @default(uuid()) @db.Uuid
+  chatId    String      @map("chat_id") @db.Uuid
+  userId    String      @map("user_id")
+  content   String      @map("message")
+  response  String?
+  role      MessageRole @default(USER)
+  createdAt DateTime    @default(now()) @map("created_at")
+
+  // Foreign key relationship
+  session ChatSession @relation(fields: [chatId], references: [id], onDelete: Cascade)
+
+  @@index([chatId])
+  @@index([userId])
+  @@index([createdAt])
+  @@map("chats")
+}
+
+enum MessageRole {
+  USER
+  ASSISTANT
+  SYSTEM
+}
+
+// Optional: Add a model for API usage tracking
+model ApiUsage {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id")
+  chatId    String   @map("chat_id") @db.Uuid
+  tokens    Int?
+  cost      Float?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([userId])
+  @@index([chatId])
+  @@map("api_usage")
+}
