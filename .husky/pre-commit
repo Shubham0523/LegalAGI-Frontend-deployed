@@ -1,25 +1,36 @@
-#!/bin/sh
-. "$(dirname "$0")/_/husky.sh"
-
 echo '🏗️👷 Styling, testing and building your project before committing'
 
-# Prettier
-npx prettier --check . || (
-    echo '❌ Prettier failed. Run `npx prettier --write .`';
-    exit 1
+# Check Prettier standards
+bun run check-format ||
+(
+    echo '🤢🤮🤢🤮 Its FOKING RAW - Your styling looks disgusting. 🤢🤮🤢🤮
+            Prettier Check Failed. Run npm run format, add changes and try commit again.';
+    false;
 )
 
-# ESLint
-npx eslint . || (
-    echo '❌ ESLint failed. Fix linting errors and try again.';
-    exit 1
+# Check ESLint Standards
+bun run lint ||
+(
+        echo '😤🏀👋😤 Get that weak shit out of here! 😤🏀👋😤 
+                ESLint Check Failed. Make the required changes listed above, add changes and try to commit again.'
+        false; 
 )
 
-# TypeScript Type Check
-npx tsc --noEmit || (
-    echo '❌ Type check failed. Fix TypeScript errors.';
-    exit 1
+# Check tsconfig standards
+bun run check-types ||
+(
+    echo '🤡😂❌🤡 Failed Type check. 🤡😂❌🤡
+            Are you seriously trying to write that? Make the changes required above.'
+    false;
 )
 
-# Build (Optional - can be slow)
-echo '✅ Code passes all checks. Proceeding to commit.'
+# If everything passes... Now we can commit
+echo '🤔🤔🤔🤔... Alright.... Code looks good to me... Trying to build now. 🤔🤔🤔🤔'
+
+bun run build ||
+(
+    echo '❌👷🔨❌ Better call Bob... Because your build failed ❌👷🔨❌
+            Next build failed: View the errors above to see why. 
+    '
+    false;
+)

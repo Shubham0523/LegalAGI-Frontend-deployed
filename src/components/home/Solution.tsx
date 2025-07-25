@@ -372,8 +372,8 @@ export default function Solution() {
 
             <p className="text-gray-300 leading-relaxed text-lg">
               By combining cutting-edge AI technology with legal expertise,
-              we're creating a platform that provides accurate, transparent, and
-              accessible legal information for everyone.
+              we&apos;re creating a platform that provides accurate,
+              transparent, and accessible legal information for everyone.
             </p>
 
             <motion.div

@@ -37,7 +37,7 @@ export default function RootLayout({
         >
           <Navbar />
           {children}
-          <MobileNavbar />
+          {/* <MobileNavbar /> */}
           <Analytics />
         </body>
       </html>

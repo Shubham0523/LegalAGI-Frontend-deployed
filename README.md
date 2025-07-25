@@ -209,12 +209,14 @@ We welcome contributions from the developer community!
    ```
 
 3. **Development Standards**
+
    - Follow TypeScript best practices
    - Maintain consistent code formatting
    - Write comprehensive commit messages
    - Add appropriate documentation
 
 4. **Testing Requirements**
+
    - Test new features thoroughly
    - Ensure existing functionality remains intact
    - Add unit tests for new components
