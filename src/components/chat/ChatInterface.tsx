@@ -93,9 +93,12 @@ export function ChatInterface({
     setMessages((prev) => [...prev, tempUserMessage]);
 
     try {
+      // Create a new session if there isn't one
+      const chatId = currentSession?.id || "";
+
       const response = await apiClient.sendMessage({
         message,
-        chatId: currentSession?.id,
+        chatId, // Now this is guaranteed to be a string
       });
 
       // If this is a new chat, update the URL and current session

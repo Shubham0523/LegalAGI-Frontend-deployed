@@ -21,7 +21,7 @@ export interface Message {
 
 export interface CreateChatRequest {
   message: string;
-  chatId?: string;
+  chatId: string;
 }
 
 export interface CreateChatResponse {

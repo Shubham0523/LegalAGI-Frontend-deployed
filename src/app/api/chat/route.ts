@@ -70,7 +70,7 @@ export async function POST(request: NextRequest) {
       });
 
       const response: CreateChatResponse = {
-        chatId,
+        chatId: chatId,
         message: userMessage,
         response: aiResponse,
       };
