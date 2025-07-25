@@ -4,8 +4,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Analytics } from "@vercel/analytics/react";
-import Navbar from "@/components/common/Navbar";
-// import MobileNavbar from "@/components/common/MobileNavbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,9 +33,7 @@ export default function RootLayout({
         <body
           className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         >
-          <Navbar />
           {children}
-          {/* <MobileNavbar /> */}
           <Analytics />
         </body>
       </html>

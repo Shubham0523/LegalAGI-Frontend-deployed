@@ -1,13 +1,39 @@
 # ⚖️ NyayraAI LegalAGI Frontend
 
 [![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-blue.svg)](LICENSE)
-[![Bun](https://img.shields.io/badge/Runtime-Bun-black)](https://bun.sh)
+[![Node.js](https://img.shields.io/badge/Runtime-Node.js-green)](https://nodejs.org)
 [![Next.js](https://img.shields.io/badge/Framework-Next.js-black)](https://nextjs.org)
 [![Clerk](https://img.shields.io/badge/Auth-Clerk-purple)](https://clerk.com)
 [![Supabase](https://img.shields.io/badge/Database-Supabase-green)](https://supabase.com)
 [![Prisma](https://img.shields.io/badge/ORM-Prisma-indigo)](https://prisma.io)
 
 A modern, full-stack frontend for the **NyayraAI Legal RAG platform** — a sophisticated Retrieval-Augmented Generation (RAG) system specialized in Indian law. This frontend delivers a secure, session-based legal AI chat experience with comprehensive user authentication, persistent conversation history, and an intuitive user interface designed for legal professionals and citizens seeking legal guidance.
+
+---
+
+## 📚 Initial Legal Knowledge Base
+
+The AI assistant is currently trained on the following Indian legal texts:
+
+- **Companies Act, 2013**
+- **Constitution of India**
+- **Indian Contract Act, 1872**
+- **Indian Evidence Act, 1872**
+- **Information Technology Act, 2000**
+- **Negotiable Instruments Act, 1881**
+
+These documents form the foundation for all legal responses and insights provided through the platform.
+
+### 🔍 Sample Questions You Can Ask:
+
+- _What are the duties of a director under the Companies Act, 2013?_
+- _Can the Constitution override state laws?_
+- _What constitutes a valid contract under Indian law?_
+- _How is electronic evidence treated under Indian Evidence Act?_
+- _What are the penalties under the IT Act for data breaches?_
+- _Is a handwritten promissory note legally enforceable under the Negotiable Instruments Act?_
+
+---
 
 ---
 
@@ -54,15 +80,15 @@ A modern, full-stack frontend for the **NyayraAI Legal RAG platform** — a soph
 
 ## 🧱 Technical Architecture
 
-| Component           | Technology                         | Purpose                             | Implementation Details                                |
-| ------------------- | ---------------------------------- | ----------------------------------- | ----------------------------------------------------- |
-| **Runtime**         | Bun                                | High-performance JavaScript runtime | 2x faster than Node.js, native TypeScript support     |
-| **Framework**       | Next.js 14 (App Router)            | React-based frontend with SSR       | Latest App Router for optimal performance             |
-| **Authentication**  | Clerk                              | Enterprise-grade auth solution      | JWT tokens, middleware protection, session management |
-| **Database**        | Supabase (PostgreSQL)              | Scalable cloud database             | Real-time subscriptions, row-level security           |
-| **ORM**             | Prisma                             | Type-safe database client           | Auto-generated types, migration management            |
-| **Styling**         | Tailwind CSS                       | Utility-first CSS framework         | Responsive design, custom component library           |
-| **API Integration** | Custom Next.js APIs + External RAG | Full-stack API development          | RESTful endpoints, error handling, validation         |
+| Component           | Technology                         | Purpose                        | Implementation Details                                |
+| ------------------- | ---------------------------------- | ------------------------------ | ----------------------------------------------------- |
+| **Runtime**         | Node.js                            | JavaScript runtime             | Stable LTS version, proven production reliability     |
+| **Framework**       | Next.js 14 (App Router)            | React-based frontend with SSR  | Latest App Router for optimal performance             |
+| **Authentication**  | Clerk                              | Enterprise-grade auth solution | JWT tokens, middleware protection, session management |
+| **Database**        | Supabase (PostgreSQL)              | Scalable cloud database        | Real-time subscriptions, row-level security           |
+| **ORM**             | Prisma                             | Type-safe database client      | Auto-generated types, migration management            |
+| **Styling**         | Tailwind CSS                       | Utility-first CSS framework    | Responsive design, custom component library           |
+| **API Integration** | Custom Next.js APIs + External RAG | Full-stack API development     | RESTful endpoints, error handling, validation         |
 
 ---
 
@@ -72,25 +98,18 @@ A modern, full-stack frontend for the **NyayraAI Legal RAG platform** — a soph
 
 Ensure you have the following installed and configured:
 
-- **[Bun](https://bun.sh/docs/installation)** (v1.0 or higher)
-- **Git** for version control
+- **[Node.js](https://nodejs.org)** (v18.0 or higher)
+- **npm** (comes with Node.js)
 - **Supabase project** with PostgreSQL database
 - **Clerk project** with frontend API and JWT configuration
 - **Running instance** of NyayraAI RAG backend service
 
 ### Installation Steps
 
-1. **Clone the Repository**
-
-   ```bash
-   git clone https://github.com/NyayraAI/LegalAGI-Frontend.git
-   cd LegalAGI-Frontend
-   ```
-
 2. **Install Dependencies**
 
    ```bash
-   bun install
+   npm install
    ```
 
 3. **Environment Configuration**
@@ -119,17 +138,16 @@ Ensure you have the following installed and configured:
 
    ```bash
    # Generate Prisma client
-   bunx prisma generate
+   npx prisma generate
 
    # Run database migrations
-   bunx prisma migrate dev --name init
-
+   npx prisma migrate dev --name init
    ```
 
 5. **Development Server**
 
    ```bash
-   bun run dev
+   npm run dev
    ```
 
    Access the application at: **http://localhost:3000**
@@ -168,7 +186,7 @@ Ensure you have the following installed and configured:
 
 ### Frontend Optimizations
 
-- **Bun Runtime**: Superior performance compared to traditional Node.js
+- **Node.js Runtime**: Proven performance and stability
 - **Next.js App Router**: Optimized rendering with RSC (React Server Components)
 - **Code Splitting**: Automatic code splitting for faster page loads
 
@@ -272,11 +290,11 @@ For detailed license terms, see the [LICENSE](LICENSE) file.
 
 Built by [Shubham Arora](https://github.com/Shubham0523) and the NyayraAI community using industry-leading technologies:
 
+- **[Node.js](https://nodejs.org)** - JavaScript runtime environment
 - **[Clerk](https://clerk.com)** - Comprehensive authentication and user management
 - **[Supabase](https://supabase.com)** - Open-source Firebase alternative with PostgreSQL
 - **[Prisma](https://prisma.io)** - Next-generation ORM with type safety
 - **[Next.js](https://nextjs.org)** - React framework with App Router
-- **[Bun](https://bun.sh)** - All-in-one JavaScript runtime and package manager
 - **[Tailwind CSS](https://tailwindcss.com)** - Utility-first CSS framework
 
 Special thanks to the open-source community and all contributors who make projects like this possible.

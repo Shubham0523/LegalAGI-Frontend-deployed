@@ -27,7 +27,7 @@ const footerLinks = {
     { href: "/services/compliance", label: "Compliance", icon: Users },
   ],
   company: [
-    { href: "/about", label: "About Us" },
+    // { href: "/about", label: "About Us" },
     { href: "/team", label: "Our Team" },
     { href: "/careers", label: "Careers" },
     { href: "/news", label: "News & Insights" },

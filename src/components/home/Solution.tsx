@@ -388,7 +388,7 @@ export default function Solution() {
               className="mt-8"
             >
               <Link
-                href="/about"
+                href="/"
                 className="group relative inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full text-white font-medium shadow-lg shadow-blue-900/20 hover:shadow-xl hover:shadow-blue-900/30 transition-all duration-300"
               >
                 <span>Explore Our Technology</span>
