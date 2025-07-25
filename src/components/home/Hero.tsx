@@ -103,10 +103,6 @@ export default function Hero() {
               </div>
             </div>
           </motion.div>
-          <p className="mt-4 text-xl text-gray-300 max-w-[600px]">
-            *Disclaimer: The chatbot can only be tested locally since clerk does
-            not allow authentication in production on vercel deployed apps.
-          </p>
         </div>
       </div>
     </section>
