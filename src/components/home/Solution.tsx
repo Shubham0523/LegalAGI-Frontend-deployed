@@ -103,8 +103,9 @@ export default function Solution() {
               variants={itemVariants}
               className="mt-6 text-lg text-gray-300 max-w-3xl mx-auto"
             >
-              Project Nyayra introduces a comprehensive ecosystem of tools and
-              infrastructure to democratize legal knowledge access across India.
+              Project Nyayra is building the tools and infrastructure needed to
+              make legal knowledge easy to access, understand, and use across
+              India.
             </motion.p>
           </div>
 

@@ -7,15 +7,15 @@ export default function ProblemStatement() {
   const problems = [
     {
       id: 1,
-      text: "Legal knowledge is inaccessible to 90% of India",
+      text: "Legal research is time-consuming and often inefficient for busy lawyers",
     },
     {
       id: 2,
-      text: "No public infrastructure for legal search and reasoning",
+      text: "There's a lack of transparent, reliable tools that support deep legal reasoning",
     },
     {
       id: 3,
-      text: "Centralized tools like Claude or GPT-4 are not transparent",
+      text: "Existing AI assistants often hallucinate, giving inaccurate or misleading information",
     },
   ];
 
@@ -73,9 +73,9 @@ export default function ProblemStatement() {
 
           <motion.div variants={itemVariants} className="mt-12 text-center">
             <p className="text-gray-400 max-w-2xl mx-auto">
-              These challenges create a significant barrier to legal access in
-              India, leaving millions without the ability to understand or
-              leverage their legal rights.
+              When legal professionals lack efficient tools, the ripple effect
+              is nationwide — millions are left without clear understanding of
+              their rights or legal remedies.
             </p>
           </motion.div>
         </motion.div>

@@ -1,4 +1,4 @@
-import { SignIn } from "@clerk/nextjs";
+import { SignIn, SignUp } from "@clerk/nextjs";
 import React from "react";
 
 export default function LoginPage() {
@@ -10,12 +10,11 @@ export default function LoginPage() {
             Welcome to NyayraAI
           </h1>
           <p className="text-sm text-muted-foreground">
-            Please login to continue
+            Please Signup to continue
           </p>
         </div>
-
-        {/* Clerk SignIn component inside custom wrapper */}
-        <SignIn
+        <SignUp
+          redirectUrl="/chat"
           appearance={{
             elements: {
               card: "shadow-none border-none",

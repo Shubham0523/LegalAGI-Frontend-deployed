@@ -104,7 +104,7 @@ export default function CallToAction() {
               className="inline-flex h-12 items-center justify-center rounded-md border border-gray-700 bg-gray-800 px-6 py-3 font-medium text-gray-200 transition-colors hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-gray-900"
             >
               <Linkedin className="mr-2 h-5 w-5" />
-              Follow on Twitter
+              Follow on Linkedin
             </Link>
           </motion.div>
 

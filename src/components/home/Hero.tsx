@@ -36,7 +36,8 @@ export default function Hero() {
                 Project Nyayra
               </h1>
               <p className="mt-4 text-xl text-gray-300 max-w-[600px]">
-                India&apos;s First Open Legal AGI Infrastructure
+                An AI legal chatbot that only answers what it knows — no
+                guesswork, no hallucinations.
               </p>
             </motion.div>
 
@@ -83,12 +84,12 @@ export default function Hero() {
 
                   <div className="flex-1 flex items-center justify-center">
                     <div className="text-center">
-                      <div className="text-purple-500 text-5xl mb-4">⚖️</div>
+                      <div className="text-purple-500 text-5xl mb-4">🧠</div>
                       <div className="text-xl font-semibold text-gray-200">
                         Legal Knowledge for All
                       </div>
                       <div className="text-sm text-gray-400 mt-2">
-                        Transparent • Open Source • Multilingual
+                        Open Source • Accurate • Transparent
                       </div>
                     </div>
                   </div>

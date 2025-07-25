@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+// import Image from "next/image";
 import { Menu } from "lucide-react";
 import { Button } from "../ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet";
@@ -60,12 +61,13 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-4 flex items-center justify-between">
+      <div className="container mx-auto px-4 flex items-center justify-between p-2">
         {/* Logo */}
         <Link
           href="#home"
           className="font-bold text-2xl lg:text-3xl xl:text-4xl text-white"
         >
+          {/* <Image src="/logo.png" alt="NyayraAI" width={100} height={50} /> */}
           NyayraAI
         </Link>
 
@@ -139,6 +141,34 @@ export default function Navbar() {
                   {link.name}
                 </Link>
               ))}
+              <div className="">
+                <SignedIn>
+                  <UserButton />
+                  <SignOutButton>
+                    <Button
+                      variant="outline"
+                      className="text-[#b3d0cc] border-[#515a63] hover:bg-[#3d4945] hover:text-[#d3dcdb]"
+                    >
+                      Sign Out
+                    </Button>
+                  </SignOutButton>
+                </SignedIn>
+                <SignedOut>
+                  <SignInButton mode="modal">
+                    <Button
+                      variant="ghost"
+                      className="text-[#b3d0cc] hover:bg-[#3d4945] hover:text-[#d3dcdb]"
+                    >
+                      Login
+                    </Button>
+                  </SignInButton>
+                  <SignUpButton>
+                    <Button className="bg-[#515a63] text-[#d3dcdb] hover:bg-[#b3d0cc] hover:text-[#2b3029]">
+                      Sign Up
+                    </Button>
+                  </SignUpButton>
+                </SignedOut>
+              </div>
               <Button className="w-full mt-4">
                 <a href="https://www.notion.so/Join-Project-Nyayra-LegalAGI-Help-Us-Build-India-s-Legal-AI-Infrastructure-22989a49cf368081936aced439dc809e">
                   Join Now
