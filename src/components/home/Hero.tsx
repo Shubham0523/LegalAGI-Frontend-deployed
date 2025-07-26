@@ -114,9 +114,9 @@ export default function Hero() {
               </motion.div>
 
               <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-100 to-cyan-200 leading-tight">
-                Legal AI for <br className="hidden sm:block" />
+                Finally, an AI that <br className="hidden sm:block" />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
-                  Everyone
+                  doesn&apos;t pretend to be a LAWYER
                 </span>
               </h1>
 
